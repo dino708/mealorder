@@ -1,5 +1,8 @@
--- MealOrder Final schema snapshot. IMPORT ONLY into a new empty database.
--- Alternative to php artisan migrate. Seeder must be run afterwards.
+-- MealOrder Database Schema
+-- Import this SQL file only into a new, empty MySQL database.
+-- This file is an alternative to Laravel migrations.
+-- Run php artisan db:seed after successful import.
+-- Do not import into an existing production database.
 SET NAMES utf8mb4;
 CREATE TABLE migrations (id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,migration VARCHAR(255) NOT NULL,batch INT NOT NULL) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 CREATE TABLE `users` (
