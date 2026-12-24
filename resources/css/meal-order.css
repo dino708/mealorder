@@ -2290,3 +2290,6 @@
 .mo-quick a:hover {
   border-color: var(--mo-green);
 }
+.mo-hero-art img {
+  border-radius: 28px;
+}
