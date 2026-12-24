@@ -9,18 +9,7 @@ Lulus:
 - Lebar 390px dan 768px tanpa geser horizontal
 - Admin: preview foto, file tidak valid ditolak, navigasi, status pesanan, pembayaran
 
-## Customer desktop
-
-![Customer desktop](bukti/customer-desktop.png)
-
-## Customer HP
-
-![Customer HP](bukti/customer-mobile.png)
-
-## Admin
-
-![Admin](bukti/admin-desktop.png)
-
-## Form upload
-
-![Form upload](bukti/admin-form.png)
+![Customer desktop](customer-desktop.png)
+![Customer HP](customer-mobile.png)
+![Admin](admin-desktop.png)
+![Form upload](admin-form.png)
