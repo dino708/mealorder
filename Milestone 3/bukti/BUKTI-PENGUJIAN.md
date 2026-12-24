@@ -1,4 +1,4 @@
-# Bukti pengujian frontend (commit 00ec0ab)
+# Bukti pengujian frontend (commit 936a2c2)
 
 Dijalankan dengan tools/ui_mock_test.py di Chromium. API dan data DITIRU (mock), bukan server Laravel asli.
 Screenshot diambil oleh Claude; font disisipkan lokal untuk pengambilan gambar.

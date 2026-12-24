@@ -19,6 +19,7 @@ Frontend ini menyempurnakan baseline tim yang sudah ada. Desain awal dibuat deng
 | fc27a87 | feat(ui): add 3D tilt effect to meal cards |
 | 93d59c2 | feat(ui): redesign cart panel |
 | 00ec0ab | feat(ui): redesign admin dashboard |
+| 936a2c2 | feat(ui): replace menu illustrations with Stitch images |
 
 ## Modul
 - Modul 3: Fetch API untuk katalog, filter, keranjang, checkout, pesanan, dan admin (`resources/js/meal.js`, sebagian besar dari baseline).
