@@ -14,6 +14,11 @@ class MealCard extends HTMLElement {
         button{background:#b9430b;color:white;border:0;border-radius:10px;padding:10px 13px;font:inherit;font-weight:700;cursor:pointer;white-space:nowrap}button:disabled{opacity:.45;cursor:default}button:focus-visible{outline:3px solid #d69b37;outline-offset:3px}
         button.details{background:transparent;color:#b9470b;padding:4px 0;text-align:left;font-size:12px;margin-bottom:8px;white-space:normal}
         @media(max-width:520px){.photo{aspect-ratio:4/3}.photo span{font-size:45px}.body{padding:10px}.foot{flex-wrap:wrap}.price{font-size:14px}h3{font-size:15px}button{font-size:12px;padding:8px 10px}}
+        article{transition:transform .15s ease-out,box-shadow .18s,border-color .18s;will-change:transform}
+        article:hover{border-color:var(--mo-green,#b9430b);box-shadow:0 18px 30px -12px rgba(90,30,0,.35)}
+        .category,.price,button.details{color:var(--mo-green,#b9430b)}
+        .foot button{background:var(--mo-green,#b9430b)}
+        @media(prefers-reduced-motion:reduce){article{transition:none}}
         </style><article><div class="photo"><img class="placeholder" src="/images/meal-placeholder.svg" alt=""><small>Foto belum tersedia</small></div><div class="body"><div class="category"></div><h3></h3><p class="desc"></p><p class="stock"></p><button type="button" class="details">Lihat detail</button><div class="foot"><p class="price"></p><button type="button"></button></div></div></article>`;
         const $=s=>this.shadowRoot.querySelector(s);
         const path=String(p.image||'').replace(/^\/?storage\//,'').replace(/^\//,'');
@@ -21,6 +26,16 @@ class MealCard extends HTMLElement {
         $('.category').textContent=p.category?.name||'Menu';$('h3').textContent=p.name;$('.desc').textContent=p.description||'Pesan sesuai jadwal pre-order.';
         $('.price').textContent=rupiah(p.price);$('.stock').textContent=p.stock>0?`Tersedia ${p.stock} porsi`:'Stok habis';
         this.updateButton();
+                const card=$('article');
+        if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches){
+            card.onpointermove=e=>{
+                const r=card.getBoundingClientRect();
+                const x=(e.clientX-r.left)/r.width-.5;
+                const y=(e.clientY-r.top)/r.height-.5;
+                card.style.transform=`perspective(700px) rotateX(${-y*8}deg) rotateY(${x*8}deg)`;
+            };
+            card.onpointerleave=()=>card.style.transform='';
+        }
         $('.details').onclick=()=>this.dispatchEvent(new CustomEvent('detail-meal',{detail:p,bubbles:true,composed:true}));
         $('.foot button').onclick=()=>this.dispatchEvent(new CustomEvent('add-meal',{detail:p,bubbles:true,composed:true}));
     }
