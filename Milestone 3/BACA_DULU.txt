@@ -1,0 +1,8 @@
+Folder ini hanya berisi frontend. Jalankan dari repo lengkap:
+https://github.com/dino708/mealorder
+
+1. composer install && npm install
+2. Siapkan .env dan database (lihat docs/INSTALLATION.md)
+3. php artisan serve   (terminal 1)
+4. npm run dev         (terminal 2)
+5. Buka http://127.0.0.1:8000
