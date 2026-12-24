@@ -4,15 +4,23 @@ Dijalankan dengan tools/ui_mock_test.py di Chromium. API dan data DITIRU (mock),
 Screenshot diambil oleh Claude; font disisipkan lokal untuk pengambilan gambar.
 
 Lulus:
+
 - Customer: katalog 12 menu, pencarian, tambah keranjang, estimasi, checkout
 - Lebar 390px dan 768px tanpa geser horizontal
 - Admin: preview foto, file tidak valid ditolak, navigasi, status pesanan, pembayaran
 
 ## Customer desktop
-![](customer-desktop.png)
+
+![Customer desktop](bukti/customer-desktop.png)
+
 ## Customer HP
-![](customer-mobile.png)
+
+![Customer HP](bukti/customer-mobile.png)
+
 ## Admin
-![](admin-desktop.png)
+
+![Admin](bukti/admin-desktop.png)
+
 ## Form upload
-![](admin-form.png)
+
+![Form upload](bukti/admin-form.png)
