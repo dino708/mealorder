@@ -2191,3 +2191,39 @@
 .mo-brand .mo-wordmark {
   letter-spacing: -0.01em;
 }
+/* Commit 2: palet dan hero */
+.mo,
+.mo-auth,
+.mo-admin {
+  --mo-green: #a40602;
+  --mo-accent: #ffb020;
+  --mo-bg: #fdf8f3;
+  --mo-line: #eeddd0;
+}
+.mo-hero {
+  background: linear-gradient(135deg, #fff3e2, #ffe4bd);
+  border: 1px solid #f3d3a4;
+  border-bottom: 6px solid #e8b266;
+  box-shadow: 0 18px 40px -22px rgba(90, 30, 0, 0.45);
+}
+.mo-hero h1 em {
+  color: var(--mo-green);
+}
+.mo-hero .mo-eyebrow {
+  color: var(--mo-green);
+}
+.mo-hero .mo-btn {
+  box-shadow: 0 5px 0 #6b0301;
+  transition:
+    transform 0.12s,
+    box-shadow 0.12s;
+}
+.mo-hero .mo-btn:active {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 #6b0301;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mo-hero .mo-btn {
+    transition: none;
+  }
+}
