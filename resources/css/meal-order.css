@@ -2258,3 +2258,35 @@
     transition: none;
   }
 }
+/* Commit 5: dashboard admin */
+.mo-sidebar {
+  background: #2a1a14;
+}
+.mo-sidebar .mo-mark {
+  background: var(--mo-accent);
+}
+.mo-sidebar .mo-wordmark > span {
+  color: var(--mo-accent);
+}
+.mo-sidebar nav a:hover {
+  background: #4a2c20;
+}
+.mo-sidebar nav a.active {
+  background: var(--mo-green);
+  color: #fff;
+  box-shadow: 0 4px 0 #6b0301;
+}
+.mo-metric {
+  border-top: 4px solid var(--mo-accent);
+  border-bottom: 4px solid #f0dcc4;
+  box-shadow: 0 14px 26px -18px rgba(90, 30, 0, 0.45);
+}
+.mo-metric strong {
+  color: var(--mo-green);
+}
+.mo-quick a {
+  border-bottom: 4px solid #e8c9a0;
+}
+.mo-quick a:hover {
+  border-color: var(--mo-green);
+}
